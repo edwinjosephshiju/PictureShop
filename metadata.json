@@ -1,0 +1,6 @@
+{
+  "name": "PictureShop",
+  "description": "Offline-first 9:16 layered photo editor with masks, shapes, blend modes, and Figma SDS design tokens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
